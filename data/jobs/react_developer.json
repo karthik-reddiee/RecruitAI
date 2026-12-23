@@ -1,0 +1,53 @@
+{
+  "job_id": "JOB003",
+  "title": "React Developer",
+  "category": "Software Development",
+  "description": "We are looking for a React Developer to create and maintain responsive user interfaces for web applications. The ideal candidate understands JavaScript, component-based development, and core web technologies.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Build and maintain user interfaces with React.",
+    "Create reusable components and clear front-end code.",
+    "Connect interfaces to REST APIs.",
+    "Implement responsive layouts and accessible interactions.",
+    "Troubleshoot browser and application issues.",
+    "Participate in code reviews and team discussions.",
+    "Collaborate with design and backend team members."
+  ],
+  "required_skills": [
+    "JavaScript fundamentals",
+    "React components, props, and state",
+    "HTML and CSS",
+    "Basic asynchronous programming",
+    "REST API concepts",
+    "Problem-solving skills",
+    "Git and version control basics"
+  ],
+  "preferred_skills": [
+    "TypeScript",
+    "React Router",
+    "State management fundamentals",
+    "Frontend testing",
+    "Build tools such as Vite",
+    "Accessibility practices"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}

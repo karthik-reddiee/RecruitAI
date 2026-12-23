@@ -1,0 +1,53 @@
+{
+  "job_id": "JOB005",
+  "title": "AI/ML Engineer",
+  "category": "Software Development",
+  "description": "We are looking for an AI/ML Engineer to help prepare data, build machine learning prototypes, and evaluate model performance. The ideal candidate has programming skills and a sound understanding of foundational machine learning concepts.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Prepare and validate datasets for machine learning tasks.",
+    "Implement and evaluate baseline machine learning models.",
+    "Analyze model results and document findings.",
+    "Build reproducible data and model workflows.",
+    "Collaborate with software and data team members.",
+    "Help investigate model and pipeline issues.",
+    "Participate in technical reviews and team discussions."
+  ],
+  "required_skills": [
+    "Python programming",
+    "Basic statistics and probability",
+    "Machine learning fundamentals",
+    "Data cleaning and preparation",
+    "Basic knowledge of NumPy and pandas",
+    "Problem-solving skills",
+    "Git and version control basics"
+  ],
+  "preferred_skills": [
+    "scikit-learn",
+    "PyTorch or TensorFlow fundamentals",
+    "SQL",
+    "Model evaluation techniques",
+    "Jupyter notebooks",
+    "Basic cloud or container knowledge"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}

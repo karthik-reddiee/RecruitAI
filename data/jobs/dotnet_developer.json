@@ -1,0 +1,53 @@
+{
+  "job_id": "JOB004",
+  "title": ".NET Developer",
+  "category": "Software Development",
+  "description": "We are looking for a .NET Developer to build and support maintainable application services. The ideal candidate understands C#, object-oriented programming, and modern API development fundamentals.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Develop and maintain applications using C# and .NET.",
+    "Write readable, reusable, and well-tested code.",
+    "Build and integrate REST APIs.",
+    "Work with relational databases and application data.",
+    "Investigate and resolve software defects.",
+    "Participate in code reviews and team discussions.",
+    "Collaborate with developers and other project stakeholders."
+  ],
+  "required_skills": [
+    "C# programming fundamentals",
+    "Object-oriented programming",
+    "Basic data structures and algorithms",
+    "SQL and database fundamentals",
+    "REST API concepts",
+    "Problem-solving skills",
+    "Git and version control basics"
+  ],
+  "preferred_skills": [
+    "ASP.NET Core",
+    "Entity Framework Core",
+    "Unit testing with xUnit or NUnit",
+    "SQL Server or PostgreSQL",
+    "Dependency injection",
+    "Docker fundamentals"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}

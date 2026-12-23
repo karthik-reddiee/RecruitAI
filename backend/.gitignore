@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.py[cod]
+
+# Local runtime data
+backend/database/*.db
+backend/database/*.db-*
+models/**/*.bin
+
+# Node/Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# macOS/editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,53 @@
+{
+  "job_id": "JOB006",
+  "title": "Data Analyst",
+  "category": "Software Development",
+  "description": "We are looking for a Data Analyst to prepare, explore, and communicate data that supports informed business decisions. The ideal candidate is comfortable with spreadsheets, SQL fundamentals, and presenting clear analytical findings.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Collect, clean, and validate datasets.",
+    "Use SQL to retrieve and summarize data.",
+    "Create reports and visualizations for stakeholders.",
+    "Identify trends, patterns, and data quality issues.",
+    "Document analytical methods and findings.",
+    "Collaborate with business and technical team members.",
+    "Support recurring reporting and ad hoc analysis."
+  ],
+  "required_skills": [
+    "SQL fundamentals",
+    "Spreadsheet skills",
+    "Basic statistics",
+    "Data cleaning and validation",
+    "Clear written and verbal communication",
+    "Analytical problem-solving",
+    "Attention to detail"
+  ],
+  "preferred_skills": [
+    "Power BI or Tableau",
+    "Python with pandas",
+    "Dashboard design",
+    "Relational database concepts",
+    "Data storytelling",
+    "Basic knowledge of data warehouses"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}

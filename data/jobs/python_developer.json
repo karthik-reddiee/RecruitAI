@@ -1,0 +1,54 @@
+
+{
+  "job_id": "JOB001",
+  "title": "Python Developer",
+  "category": "Software Development",
+  "description": "We are looking for a Python Developer to build, maintain, and improve software applications. The ideal candidate should understand Python programming, problem-solving, and software development fundamentals.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Develop and maintain applications using Python.",
+    "Write clean, readable, and reusable code.",
+    "Build and integrate REST APIs.",
+    "Work with databases to store and retrieve application data.",
+    "Identify and fix software bugs.",
+    "Participate in code reviews and team discussions.",
+    "Collaborate with other developers and team members."
+  ],
+  "required_skills": [
+    "Python programming",
+    "Basic knowledge of data structures and algorithms",
+    "Object-oriented programming fundamentals",
+    "SQL and database fundamentals",
+    "REST API concepts",
+    "Problem-solving skills",
+    "Git and version control basics"
+  ],
+  "preferred_skills": [
+    "FastAPI or Django",
+    "Flask",
+    "PostgreSQL or MySQL",
+    "Basic knowledge of cloud platforms",
+    "Unit testing",
+    "Docker fundamentals"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}

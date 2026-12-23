@@ -1,0 +1,53 @@
+{
+  "job_id": "JOB002",
+  "title": "Java Developer",
+  "category": "Software Development",
+  "description": "We are looking for a Java Developer to build and maintain reliable application services. The ideal candidate understands Java fundamentals, object-oriented design, and collaborative software delivery.",
+  "experience": {
+    "minimum_years": 0,
+    "maximum_years": 3,
+    "level": "Entry Level to Junior"
+  },
+  "responsibilities": [
+    "Develop and maintain applications and services using Java.",
+    "Write readable, reusable, and well-tested code.",
+    "Implement and integrate REST APIs.",
+    "Work with relational databases and application data.",
+    "Investigate and resolve software defects.",
+    "Participate in code reviews and team discussions.",
+    "Collaborate with developers and other project stakeholders."
+  ],
+  "required_skills": [
+    "Java programming",
+    "Object-oriented programming fundamentals",
+    "Basic data structures and algorithms",
+    "SQL and database fundamentals",
+    "REST API concepts",
+    "Problem-solving skills",
+    "Git and version control basics"
+  ],
+  "preferred_skills": [
+    "Spring Boot",
+    "Maven or Gradle",
+    "JUnit testing",
+    "PostgreSQL or MySQL",
+    "Basic cloud platform knowledge",
+    "Docker fundamentals"
+  ],
+  "education": {
+    "preferred_qualification": "Bachelor's degree in Computer Science, Information Technology, or a related field.",
+    "note": "Equivalent practical experience may also be considered."
+  },
+  "additional_information": {
+    "salary": null,
+    "location": null,
+    "work_mode": null,
+    "employment_type": null,
+    "application_deadline": null
+  },
+  "demo_metadata": {
+    "data_type": "generic_sample",
+    "is_real_company_job": false,
+    "disclaimer": "This is a generic demonstration job description, not a verified company vacancy."
+  }
+}
